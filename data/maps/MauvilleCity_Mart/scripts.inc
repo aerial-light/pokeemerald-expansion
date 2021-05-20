@@ -11,6 +11,16 @@ MauvilleCity_Mart_EventScript_Clerk::
 	release
 	end
 
+MauvilleCity_Mart_EventScript_Clerk2::
+	lock
+	faceplayer
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart MauvilleCity_Mart_Pokemart_Alt
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
 	.align 2
 MauvilleCity_Mart_Pokemart:
 	.2byte ITEM_POKE_BALL
@@ -25,6 +35,18 @@ MauvilleCity_Mart_Pokemart:
 	.2byte ITEM_GUARD_SPEC
 	.2byte ITEM_DIRE_HIT
 	.2byte ITEM_X_ACCURACY
+	.2byte ITEM_NONE
+	release
+	end
+
+MauvilleCity_Mart_Pokemart_Alt:
+	.2byte ITEM_TM09
+	.2byte ITEM_TM40
+	.2byte ITEM_TM47
+	.2byte ITEM_TM57
+	.2byte ITEM_TM78
+	.2byte ITEM_TM82
+	.2byte ITEM_TM98
 	.2byte ITEM_NONE
 	release
 	end

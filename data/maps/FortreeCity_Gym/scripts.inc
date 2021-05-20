@@ -261,9 +261,14 @@ FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
 	.string "This is a gift from me.$"
 
 FortreeCity_Gym_Text_ExplainAerialAce:
-	.string "TM40 contains AERIAL ACE.\p"
-	.string "Its speed…\n"
-	.string "No POKéMON should be able to avoid it.\p"
+	.string "TM19 contains Roost.\p"
+	.string "With this move, the user can restore\n"
+	.string "its HP by up to half of its max HP\l"
+	.string "by landing on the ground and\l"
+	.string "resting its injured body.\p"
+	.string "However, the user loses its\n"
+	.string "Flying-type designation during\l"
+	.string "the turn, so be cautious.$"
 	.string "… … … … … …$"
 
 FortreeCity_Gym_Text_RegisteredWinona:

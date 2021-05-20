@@ -11,6 +11,16 @@ SlateportCity_Mart_EventScript_Clerk::
 	release
 	end
 
+SlateportCity_Mart_EventScript_Clerk2::
+	lock
+	faceplayer
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart SlateportCity_Mart_Pokemart_Alt
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
 	.align 2
 SlateportCity_Mart_Pokemart:
 	.2byte ITEM_POKE_BALL
@@ -22,6 +32,19 @@ SlateportCity_Mart_Pokemart:
 	.2byte ITEM_ESCAPE_ROPE
 	.2byte ITEM_REPEL
 	.2byte ITEM_HARBOR_MAIL
+	.2byte ITEM_NONE
+	release
+	end
+
+SlateportCity_Mart_Pokemart_Alt:
+	.2byte ITEM_X_ATTACK
+	.2byte ITEM_X_DEFENSE
+	.2byte ITEM_X_SPEED
+	.2byte ITEM_X_ACCURACY
+	.2byte ITEM_X_SP_ATK
+	.2byte ITEM_X_SP_DEF
+	.2byte ITEM_GUARD_SPEC
+	.2byte ITEM_DIRE_HIT
 	.2byte ITEM_NONE
 	release
 	end
