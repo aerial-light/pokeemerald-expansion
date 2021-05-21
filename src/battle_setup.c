@@ -835,6 +835,31 @@ u8 GetTrainerBattleTransition(void)
     if (gTrainerBattleOpponent_A == TRAINER_SECRET_BASE)
         return B_TRANSITION_CHAMPION;
 
+    if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_LEADER)
+    {
+        switch (gTrainerBattleOpponent_A)
+        {
+        case TRAINER_ROXANNE_1:
+            return B_TRANSITION_ROXANNE;
+        case TRAINER_BRAWLY_1:
+            return B_TRANSITION_BRAWLY;
+        case TRAINER_WATTSON_1:
+            return B_TRANSITION_WATTSON;
+        case TRAINER_FLANNERY_1:
+            return B_TRANSITION_FLANNERY;
+        case TRAINER_NORMAN_1:
+            return B_TRANSITION_NORMAN;
+        case TRAINER_WINONA_1:
+            return B_TRANSITION_WINONA;
+        case TRAINER_TATE_AND_LIZA_1:
+            return B_TRANSITION_TATE_AND_LIZA;
+        case TRAINER_JUAN_1:
+            return B_TRANSITION_JUAN;
+        default:
+            break;
+        }
+    }
+
     if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_ELITE_FOUR)
     {
         if (gTrainerBattleOpponent_A == TRAINER_SIDNEY)
