@@ -673,8 +673,8 @@
 #define FLAG_ITEM_LAVARIDGE_TOWN_HOUNDOOMITE     0x277 // Unused Flag
 #define FLAG_RECEIVED_TYRANITARITE               0x278 // Unused Flag
 #define FLAG_RECEIVED_GARDEVOIRITE               0x279 // Unused Flag
-#define FLAG_ITEM_SOOTOPOLIS_CITY_SABLENITE      0x27A // Unused Flag
-#define FLAG_ITEM_VERDANTURF_TOWN_MAWILITE       0x27B // Unused Flag
+#define FLAG_ITEM_SOOTOPOLIS_CITY_SABLENITE      0x27A
+#define FLAG_ITEM_ROUTE117_MAWILITE              0x27B
 #define FLAG_RECEIVED_AGGRONITE                  0x27C // Unused Flag
 #define FLAG_ITEM_MT_PYRE_MEDICHAMITE            0x27D // Unused Flag
 #define FLAG_ITEM_ROUTE_110_MANECTITE            0x27E // Unused Flag

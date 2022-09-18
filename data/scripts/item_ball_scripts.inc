@@ -150,6 +150,10 @@ Route117_EventScript_ItemGreatBall::
 	finditem ITEM_GREAT_BALL
 	end
 
+Route117_EventScript_ItemMawilite::
+	finditem ITEM_MAWILITE
+	end
+
 Route117_EventScript_ItemRevive::
 	finditem ITEM_REVIVE
 	end
@@ -324,6 +328,10 @@ LilycoveCity_EventScript_ItemMaxRepel::
 
 MossdeepCity_EventScript_ItemNetBall::
 	finditem ITEM_NET_BALL
+	end
+
+SootopolisCity_EventScript_ItemSablenite::
+	finditem ITEM_SABLENITE
 	end
 
 PetalburgWoods_EventScript_ItemXAttack::
