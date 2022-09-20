@@ -472,27 +472,16 @@ static void _TriggerPendingDaycareEgg(struct DayCare *daycare)
     SeedRng2(gMain.vblankCounter2);
     parent = GetParentToInheritNature(daycare);
 
+    daycare->offspringPersonality = (Random2() << 16) | ((Random() % 0xfffe) + 1);
     // don't inherit nature
     if (parent < 0)
     {
-        daycare->offspringPersonality = (Random2() << 16) | ((Random() % 0xfffe) + 1);
+        // daycare->offspringPersonality = (Random2() << 16) | ((Random() % 0xfffe) + 1);
     }
     // inherit nature
     else
     {
-        u8 wantedNature = GetNatureFromPersonality(GetBoxMonData(&daycare->mons[parent].mon, MON_DATA_PERSONALITY, NULL));
-        u32 personality;
-
-        do
-        {
-            personality = (Random2() << 16) | (Random());
-            if (wantedNature == GetNatureFromPersonality(personality) && personality != 0)
-                break; // found a personality with the same nature
-
-            natureTries++;
-        } while (natureTries <= 2400);
-
-        daycare->offspringPersonality = personality;
+        daycare->offspringNature = GetMonData(&daycare->mons[parent].mon, MON_DATA_NATURE, NULL);
     }
 
     FlagSet(FLAG_PENDING_DAYCARE_EGG);

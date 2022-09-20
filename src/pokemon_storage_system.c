@@ -9562,6 +9562,7 @@ void CreateBoxMonAt(u8 boxId, u8 boxPosition, u16 species, u8 level, u8 fixedIV,
         CreateBoxMon(&gPokemonStoragePtr->boxes[boxId][boxPosition],
                      species,
                      level,
+                     personality % NUM_NATURES,
                      fixedIV,
                      hasFixedPersonality, personality,
                      otIDType, otID);

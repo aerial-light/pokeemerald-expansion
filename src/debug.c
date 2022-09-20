@@ -2767,6 +2767,7 @@ static void DebugAction_Give_FillPC(u8 taskId) //Credit: Sierraffinity
     CreateBoxMon(&boxMon,
                  SPECIES_DEOXYS,
                  100,
+                 personality % NUM_NATURES,
                  32,
                  personality,
                  0,
