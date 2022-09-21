@@ -264,6 +264,28 @@ LavaridgeTown_EventScript_DeclineEgg::
 	release
 	end
 
+LavaridgeTown_EventScript_BlackBelt::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_TM75, LavaridgeTown_EventScript_ExplainSwordsDance
+	msgbox LavaridgeTown_Text_BlackBelt, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LavaridgeTown_EventScript_GiveSwordsDance
+	msgbox LavaridgeTown_Text_BlackBeltAnswerYes, MSGBOX_NPC
+	release
+	end
+
+LavaridgeTown_EventScript_GiveSwordsDance::
+	msgbox LavaridgeTown_Text_BlackBeltAnswerNo, MSGBOX_NPC
+	giveitem ITEM_TM75
+	setflag FLAG_RECEIVED_TM75
+	goto LavaridgeTown_EventScript_ExplainSwordsDance
+	end
+
+LavaridgeTown_EventScript_ExplainSwordsDance::
+	msgbox LavaridgeTown_Text_ExplainSwordsDance, MSGBOX_NPC
+	release
+	end
+
 LavaridgeTown_EventScript_TownSign::
 	msgbox LavaridgeTown_Text_TownSign, MSGBOX_SIGN
 	end
@@ -407,3 +429,21 @@ LavaridgeTown_Text_HerbShopSign:
 	.string "POKéMON HERB SHOP\n"
 	.string "“Bitter taste--better cure!”$"
 
+LavaridgeTown_Text_BlackBelt:
+	.string "Dance and soul make power!\n"
+	.string "Soul is way of karate for me!\p"
+	.string "You understand, yes?$"
+
+LavaridgeTown_Text_BlackBeltAnswerYes:
+	.string "OK! OK! You good kid!$"
+
+LavaridgeTown_Text_BlackBeltAnswerNo:
+	.string "Oh… I so sad and wretched…\p"
+	.string "You take this and you understand\n"
+	.string "way of karate of me, fool Trainer!$"
+
+LavaridgeTown_Text_ExplainSwordsDance:
+	.string "Suh-words Dance!\p"
+	.string "You use soulful dance for to make\n"
+	.string "power of Pokémon go up, up!\p"
+	.string "It is the way of karate I seek!$"

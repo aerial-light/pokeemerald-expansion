@@ -366,6 +366,10 @@ GraniteCave_B2F_EventScript_ItemRareCandy::
 	finditem ITEM_RARE_CANDY
 	end
 
+GraniteCave_B2F_EventScript_ItemTM65::
+	finditem ITEM_TM65
+	end
+
 JaggedPass_EventScript_ItemBurnHeal::
 	finditem ITEM_BURN_HEAL
 	end
@@ -440,6 +444,10 @@ AbandonedShip_Rooms2_1F_EventScript_ItemRevive::
 
 AbandonedShip_CaptainsOffice_EventScript_ItemStorageKey::
 	finditem ITEM_STORAGE_KEY
+	end
+
+AbandonedShip_HiddenFloorRooms_EventScript_ItemTM89::
+	finditem ITEM_TM89
 	end
 
 AbandonedShip_HiddenFloorRooms_EventScript_ItemLuxuryBall::
