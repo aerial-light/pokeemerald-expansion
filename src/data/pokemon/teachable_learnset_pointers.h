@@ -809,6 +809,7 @@ const u16 *const gTeachableLearnsets[NUM_SPECIES] =
     [SPECIES_STAKATAKA] = sStakatakaTeachableLearnset,
     [SPECIES_BLACEPHALON] = sBlacephalonTeachableLearnset,
     [SPECIES_ZERAORA] = sZeraoraTeachableLearnset,
+#if P_GEN8_POKEMON == TRUE
     [SPECIES_MELTAN] = sMeltanTeachableLearnset,
     [SPECIES_MELMETAL] = sMelmetalTeachableLearnset,
     [SPECIES_GROOKEY] = sGrookeyTeachableLearnset,
@@ -907,6 +908,7 @@ const u16 *const gTeachableLearnsets[NUM_SPECIES] =
     [SPECIES_SNEASLER] = sSneaslerTeachableLearnset,
     [SPECIES_OVERQWIL] = sOverqwilTeachableLearnset,
     [SPECIES_ENAMORUS] = sEnamorusTeachableLearnset,
+#endif
     // Megas
     [SPECIES_VENUSAUR_MEGA] = sVenusaurTeachableLearnset,
     [SPECIES_CHARIZARD_MEGA_X] = sCharizardTeachableLearnset,
@@ -978,6 +980,7 @@ const u16 *const gTeachableLearnsets[NUM_SPECIES] =
     [SPECIES_MUK_ALOLAN] = sMukAlolanTeachableLearnset,
     [SPECIES_EXEGGUTOR_ALOLAN] = sExeggutorAlolanTeachableLearnset,
     [SPECIES_MAROWAK_ALOLAN] = sMarowakAlolanTeachableLearnset,
+#ifdef P_GEN8_POKEMON
     // Galarian Forms
     [SPECIES_MEOWTH_GALARIAN] = sMeowthGalarianTeachableLearnset,
     [SPECIES_PONYTA_GALARIAN] = sPonytaGalarianTeachableLearnset,
@@ -1015,6 +1018,7 @@ const u16 *const gTeachableLearnsets[NUM_SPECIES] =
     [SPECIES_GOODRA_HISUIAN] = sGoodraHisuianTeachableLearnset,
     [SPECIES_AVALUGG_HISUIAN] = sAvaluggHisuianTeachableLearnset,
     [SPECIES_DECIDUEYE_HISUIAN] = sDecidueyeHisuianTeachableLearnset,
+#endif
     // Misc Forms
     // Cosplay Pikachu
     [SPECIES_PIKACHU_COSPLAY] = sPikachuTeachableLearnset,
@@ -1119,7 +1123,9 @@ const u16 *const gTeachableLearnsets[NUM_SPECIES] =
     [SPECIES_BASCULIN_WHITE_STRIPED] = sBasculinTeachableLearnset,
     // Darmanitan
     [SPECIES_DARMANITAN_ZEN_MODE] = sDarmanitanTeachableLearnset,
+#if P_GEN8_POKEMON == TRUE
     [SPECIES_DARMANITAN_ZEN_MODE_GALARIAN] = sDarmanitanGalarianTeachableLearnset,
+#endif
     // Deerling
     [SPECIES_DEERLING_SUMMER] = sDeerlingTeachableLearnset,
     [SPECIES_DEERLING_AUTUMN] = sDeerlingTeachableLearnset,
@@ -1132,7 +1138,9 @@ const u16 *const gTeachableLearnsets[NUM_SPECIES] =
     [SPECIES_TORNADUS_THERIAN] = sTornadusTeachableLearnset,
     [SPECIES_THUNDURUS_THERIAN] = sThundurusTeachableLearnset,
     [SPECIES_LANDORUS_THERIAN] = sLandorusTeachableLearnset,
+#if P_GEN8_POKEMON == TRUE
     [SPECIES_ENAMORUS_THERIAN] = sEnamorusTeachableLearnset,
+#endif
     // Kyurem
     [SPECIES_KYUREM_WHITE] = sKyuremTeachableLearnset,
     [SPECIES_KYUREM_BLACK] = sKyuremTeachableLearnset,
@@ -1266,6 +1274,7 @@ const u16 *const gTeachableLearnsets[NUM_SPECIES] =
     [SPECIES_NECROZMA_ULTRA] = sNecrozmaTeachableLearnset,
     // Magearna
     [SPECIES_MAGEARNA_ORIGINAL_COLOR] = sMagearnaTeachableLearnset,
+#if P_GEN8_POKEMON == TRUE
     // Cramorant
     [SPECIES_CRAMORANT_GULPING] = sCramorantTeachableLearnset,
     [SPECIES_CRAMORANT_GORGING] = sCramorantTeachableLearnset,
@@ -1303,5 +1312,6 @@ const u16 *const gTeachableLearnsets[NUM_SPECIES] =
     // Calyrex
     [SPECIES_CALYREX_ICE_RIDER] = sCalyrexIceRiderTeachableLearnset,
     [SPECIES_CALYREX_SHADOW_RIDER] = sCalyrexShadowRiderTeachableLearnset,
+#endif
 #endif
 };
