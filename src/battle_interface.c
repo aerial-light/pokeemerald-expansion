@@ -2894,14 +2894,14 @@ static void TextIntoAbilityPopUp(void *dest, u8 *windowTileData, s32 arg2, bool3
     }
 }
 
-#define MAX_CHARS_PRINTED 12
+#define MAX_CHARS_PRINTED 14
 
 static void PrintOnAbilityPopUp(const u8 *str, u8 *spriteTileData1, u8 *spriteTileData2, u32 x1, u32 x2, u32 y, u32 color1, u32 color2, u32 color3, bool32 alignAbilityChars)
 {
     u32 windowId, i;
     u8 *windowTileData;
-    u8 text1[MAX_CHARS_PRINTED];
-    u8 text2[MAX_CHARS_PRINTED];
+    u8 text1[MAX_CHARS_PRINTED+1];
+    u8 text2[MAX_CHARS_PRINTED+1];
 
     for (i = 0; i < MAX_CHARS_PRINTED; i++)
     {
