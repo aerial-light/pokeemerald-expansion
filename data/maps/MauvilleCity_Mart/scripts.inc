@@ -59,6 +59,24 @@ MauvilleCity_Mart_EventScript_Man::
 	msgbox MauvilleCity_Mart_Text_DecisionsDetermineBattle, MSGBOX_NPC
 	end
 
+MauvilleCity_Mart_EventScript_Woman::
+	goto_if_set FLAG_RECEIVED_TM58, MauvilleCity_Mart_EventScript_ExplainTM58
+	msgbox MauvilleCity_Mart_Text_DoYouLikeJetCoasters, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, MauvilleCity_Mart_EventScript_GiveTM58
+	msgbox MauvilleCity_Mart_Text_Lame, MSGBOX_NPC
+	end
+
+MauvilleCity_Mart_EventScript_GiveTM58::
+	msgbox MauvilleCity_Mart_Text_YouCool, MSGBOX_NPC
+	giveitem ITEM_TM58
+	setflag FLAG_RECEIVED_TM58
+	goto MauvilleCity_Mart_EventScript_ExplainTM58
+	end
+
+MauvilleCity_Mart_EventScript_ExplainTM58::
+	msgbox MauvilleCity_Mart_Text_SkyDropIsSick, MSGBOX_NPC
+	end
+
 MauvilleCity_Mart_Text_ItemsToTemporarilyElevateStats:
 	.string "There are items that temporarily\n"
 	.string "elevate the stats of POKéMON.\p"
@@ -73,3 +91,19 @@ MauvilleCity_Mart_Text_DecisionsDetermineBattle:
 	.string "The TRAINER's decisions determine how\n"
 	.string "battles turn out, I think.$"
 
+MauvilleCity_Mart_Text_DoYouLikeJetCoasters:
+	.string "Hey, you. Do you like scary rides,\n"
+	.string "you know, like a roller coaster?$"
+
+MauvilleCity_Mart_Text_Lame:
+	.string "…Tsk. You’re lame.$"
+
+MauvilleCity_Mart_Text_YouCool:
+	.string "…Hey, you’re cool.\n"
+	.string "Like, you are totally my BFF.\p"
+	.string "As a proof, or as a token, you know,\n"
+	.string "I’m giving you my favorite TM.$"
+
+MauvilleCity_Mart_Text_SkyDropIsSick:
+	.string "Sky Drop is seriously sick.\n"
+	.string "It totally messes with the inner ear!$"
