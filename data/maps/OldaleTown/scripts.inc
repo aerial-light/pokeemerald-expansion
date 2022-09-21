@@ -399,3 +399,30 @@ OldaleTown_Text_TownSign:
 	.string "OLDALE TOWN\n"
 	.string "“Where things start off scarce.”$"
 
+@ Full item gift debug
+OldaleTown_EventScript_DebugItems::
+	lock
+	faceplayer
+	msgbox OldaleTown_Text_DebugItems, MSGBOX_NPC
+	setvar VAR_0x8004, 1
+	goto OldaleTown_EventScript_DebugItemsLoop
+
+OldaleTown_EventScript_DebugItemsLoop:
+	addvar VAR_0x8004, 1
+	additem VAR_0x8004
+	goto_if_eq VAR_0x8004, 757, OldaleTown_EventScript_DebugItemsEnd
+	goto OldaleTown_EventScript_DebugItemsLoop
+
+OldaleTown_EventScript_DebugItemsEnd:
+	setvar VAR_0x8004, 0
+	msgbox OldaleTown_Text_DebugMega, MSGBOX_NPC
+	givemon SPECIES_MAWILE, 10, ITEM_MAWILITE
+	release
+	end
+
+OldaleTown_Text_DebugItems:
+	.string "Adding every item\n"
+	.string "in the game.$"
+
+OldaleTown_Text_DebugMega:
+	.string "Now giving Mega.$"
